@@ -1,0 +1,8860 @@
+/* iPhone 16 Pro Max - 7 */
+
+position: relative;
+width: 440px;
+height: 4696px;
+
+background: #FFFFFF;
+
+
+/* Rectangle 40004 */
+
+position: absolute;
+width: 461px;
+height: 764px;
+left: -16px;
+top: 797px;
+
+background: #333E48;
+
+
+/* cloud-icon 1 */
+
+position: absolute;
+width: 571px;
+height: 571px;
+left: 36px;
+top: 150px;
+
+background: url(cloud-icon.png);
+
+
+/* Group 1171274768 */
+
+position: absolute;
+visibility: hidden;
+width: 75px;
+height: 252px;
+left: 364px;
+top: 597px;
+
+opacity: 0.2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 75px;
+height: 62px;
+left: 364px;
+top: 723px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 75px;
+height: 62px;
+left: 364px;
+top: 597px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 75px;
+height: 62px;
+left: 364px;
+top: 787px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 75px;
+height: 62px;
+left: 364px;
+top: 661px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Frame 1171274869 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+position: relative;
+width: 181.02px;
+height: 607.59px;
+left: 140.07px;
+top: 0px;
+
+opacity: 0.3;
+
+
+/* Layer_1 */
+
+width: 181.02px;
+height: 149.65px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+width: 181.02px;
+height: 149.65px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+width: 181.02px;
+height: 149.65px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+width: 181.02px;
+height: 149.65px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group 1171274871 */
+
+position: absolute;
+width: 177.15px;
+height: 595.24px;
+left: 142px;
+top: 771px;
+
+opacity: 0.12;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 1068.62px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 771px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 1219.79px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 922.17px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group 1171274877 */
+
+position: absolute;
+width: 177.15px;
+height: 595.24px;
+left: 142px;
+top: 1971px;
+
+opacity: 0.3;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 2268.62px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 1971px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 2419.79px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 142px;
+top: 2122.17px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group 1171274881 */
+
+position: absolute;
+width: 177.15px;
+height: 595.24px;
+left: 140px;
+top: 1366px;
+
+opacity: 0.2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 140px;
+top: 1663.62px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 140px;
+top: 1366px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 140px;
+top: 1814.79px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 140px;
+top: 1517.17px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group 1171274878 */
+
+position: absolute;
+width: 177.15px;
+height: 595.24px;
+left: 145px;
+top: 2561px;
+
+opacity: 0.3;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 145px;
+top: 2858.62px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 145px;
+top: 2561px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 145px;
+top: 3009.79px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 145px;
+top: 2712.17px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group 1171274879 */
+
+position: absolute;
+width: 177.15px;
+height: 595.24px;
+left: 148px;
+top: 3147px;
+
+opacity: 0.3;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 148px;
+top: 3444.62px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 148px;
+top: 3147px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 148px;
+top: 3595.79px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 148px;
+top: 3298.17px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group 1171274880 */
+
+position: absolute;
+width: 177.15px;
+height: 595.24px;
+left: 147px;
+top: 3740px;
+
+opacity: 0.3;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 147px;
+top: 4037.62px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 147px;
+top: 3740px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #E5DCD2;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #E5DCD2;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 147px;
+top: 4188.79px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 177.15px;
+height: 146.45px;
+left: 147px;
+top: 3891.17px;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 50.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 50.93%;
+bottom: 0%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 8.93%;
+bottom: 1.2%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 8.93%;
+bottom: 1.2%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 0%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 9.03%;
+bottom: 28.42%;
+
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 9.03%;
+bottom: 28.42%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 9.03%;
+bottom: 65.27%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 0%;
+bottom: 93.69%;
+
+background: #E5DCD2;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* shield-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 381px;
+top: 2853px;
+
+background: url(shield-icon.png);
+
+
+/* Group 1171274777 */
+
+position: absolute;
+width: 88px;
+height: 439px;
+left: 0px;
+top: 608px;
+
+opacity: 0.2;
+transform: rotate(90deg);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 88px;
+height: 108.01px;
+left: 111.49px;
+top: 608px;
+
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 62.5%;
+right: -62.5%;
+top: 0%;
+bottom: 50.93%;
+
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.51%;
+right: 12.5%;
+top: 0%;
+bottom: 52.13%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.5%;
+right: 5.87%;
+top: 20.08%;
+bottom: 30.85%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.5%;
+right: 7.37%;
+top: 38.96%;
+bottom: 13.17%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.5%;
+right: 5.87%;
+top: 55.7%;
+bottom: -4.78%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 10.96%;
+right: 60.27%;
+top: 0%;
+bottom: 10.13%;
+
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.96%;
+right: 85.47%;
+top: 0%;
+bottom: 10.13%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.08%;
+right: 68.02%;
+top: 6.42%;
+bottom: 67.88%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 94.89%;
+top: 8.68%;
+bottom: 85.01%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 94.89%;
+top: 12.84%;
+bottom: 80.84%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.74%;
+top: 49.7%;
+bottom: -21.28%;
+
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 11.08%;
+right: 60.66%;
+top: 49.7%;
+bottom: -12.26%;
+
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.08%;
+right: 85.38%;
+top: 49.7%;
+bottom: -12.26%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.08%;
+right: 68.02%;
+top: 55.7%;
+bottom: 18.6%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 94.89%;
+top: 58.58%;
+bottom: 35.1%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 88px;
+height: 108.01px;
+left: 330.99px;
+top: 608px;
+
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 62.5%;
+right: -62.5%;
+top: 0%;
+bottom: 50.93%;
+
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.51%;
+right: 12.5%;
+top: 0%;
+bottom: 52.13%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.5%;
+right: 5.87%;
+top: 20.08%;
+bottom: 30.85%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.5%;
+right: 7.37%;
+top: 38.96%;
+bottom: 13.17%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 62.5%;
+right: 5.87%;
+top: 55.7%;
+bottom: -4.78%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 0%;
+bottom: 1.2%;
+
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 10.96%;
+right: 60.27%;
+top: 0%;
+bottom: 10.13%;
+
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 10.96%;
+right: 85.47%;
+top: 0%;
+bottom: 10.13%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.08%;
+right: 68.02%;
+top: 6.42%;
+bottom: 67.88%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 94.89%;
+top: 8.68%;
+bottom: 85.01%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 94.89%;
+top: 12.84%;
+bottom: 80.84%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.74%;
+top: 49.7%;
+bottom: -21.28%;
+
+transform: rotate(90deg);
+
+
+/* Group */
+
+position: absolute;
+left: 11.08%;
+right: 60.66%;
+top: 49.7%;
+bottom: -12.26%;
+
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.08%;
+right: 85.38%;
+top: 49.7%;
+bottom: -12.26%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.08%;
+right: 68.02%;
+top: 55.7%;
+bottom: 18.6%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 94.89%;
+top: 58.58%;
+bottom: 35.1%;
+
+background: #E5DCD2;
+transform: rotate(90deg);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 88px;
+height: 108.01px;
+left: 0px;
+top: 608px;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 1.47%;
+right: 73.54%;
+top: 0%;
+bottom: 52.13%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 68.37%;
+top: 20.08%;
+bottom: 30.85%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 1.47%;
+right: 68.4%;
+top: 38.96%;
+bottom: 13.17%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 68.37%;
+top: 55.7%;
+bottom: -4.78%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 1.47%;
+right: 69.75%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 1.47%;
+right: 69.75%;
+top: 0%;
+bottom: 10.13%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 1.47%;
+right: 94.95%;
+top: 0%;
+bottom: 10.13%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 80.11%;
+right: -1.01%;
+top: 6.42%;
+bottom: 67.88%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 114.99%;
+right: -20.1%;
+top: 8.68%;
+bottom: 85.01%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 114.99%;
+right: -20.1%;
+top: 12.84%;
+bottom: 80.84%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 34.88%;
+right: 36.86%;
+top: 49.7%;
+bottom: -21.28%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 34.88%;
+right: 36.86%;
+top: 49.7%;
+bottom: -12.26%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 34.88%;
+right: 61.58%;
+top: 49.7%;
+bottom: -12.26%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 80.11%;
+right: -1.01%;
+top: 55.7%;
+bottom: 18.6%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 114.99%;
+right: -20.1%;
+top: 58.58%;
+bottom: 35.1%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 88px;
+height: 108.01px;
+left: 219.5px;
+top: 608px;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 1.47%;
+right: 73.54%;
+top: 0%;
+bottom: 52.13%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 68.37%;
+top: 20.08%;
+bottom: 30.85%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 1.47%;
+right: 68.4%;
+top: 38.96%;
+bottom: 13.17%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 68.37%;
+top: 55.7%;
+bottom: -4.78%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 1.47%;
+right: 69.75%;
+top: 0%;
+bottom: 1.2%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 1.47%;
+right: 69.75%;
+top: 0%;
+bottom: 10.13%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 1.47%;
+right: 94.95%;
+top: 0%;
+bottom: 10.13%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 80.11%;
+right: -1.01%;
+top: 6.42%;
+bottom: 67.88%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 114.99%;
+right: -20.1%;
+top: 8.68%;
+bottom: 85.01%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 114.99%;
+right: -20.1%;
+top: 12.84%;
+bottom: 80.84%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 34.88%;
+right: 36.86%;
+top: 49.7%;
+bottom: -21.28%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Group */
+
+position: absolute;
+left: 34.88%;
+right: 36.86%;
+top: 49.7%;
+bottom: -12.26%;
+
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 34.88%;
+right: 61.58%;
+top: 49.7%;
+bottom: -12.26%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 80.11%;
+right: -1.01%;
+top: 55.7%;
+bottom: 18.6%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 114.99%;
+right: -20.1%;
+top: 58.58%;
+bottom: 35.1%;
+
+background: #E5DCD2;
+transform: matrix(0, 1, 1, 0, 0, 0);
+
+
+/* وش المشكلة فعليًا؟ */
+
+position: absolute;
+width: 279px;
+height: 23px;
+right: 149px;
+top: 648px;
+
+/* Head style */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* identical to box height, or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* واجهـــــة تعكـس إبداعـــــــك */
+
+position: absolute;
+width: 216px;
+height: 28px;
+left: 159px;
+top: 222px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* عبايـة تجمعـك بكــل تفاصيــــلـك */
+
+position: absolute;
+width: 159px;
+height: 27px;
+left: 138px;
+top: 162px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 300;
+font-size: 13px;
+line-height: 190%;
+/* or 25px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* وتختصر على العميلة تجربتها */
+
+position: absolute;
+width: 178px;
+height: 28px;
+left: 64px;
+top: 250px;
+
+/* Head style */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* Layer_1 */
+
+position: relative;
+width: 147px;
+height: 121px;
+left: 147px;
+top: 30px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 75.01%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.64%;
+right: 43.73%;
+top: 0%;
+bottom: 50.93%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.81%;
+right: 22.06%;
+top: 1.2%;
+bottom: 50.93%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 0%;
+top: 0%;
+bottom: 50.93%;
+
+background: #333E48;
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 71.23%;
+top: 1.2%;
+bottom: 8.93%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 96.43%;
+top: 1.2%;
+bottom: 8.93%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.88%;
+right: 71.23%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.65%;
+right: 84.23%;
+top: 93.69%;
+bottom: 0%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 15.77%;
+right: 79.12%;
+top: 93.69%;
+bottom: 0%;
+
+background: #333E48;
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 61.01%;
+right: 10.74%;
+top: 28.42%;
+bottom: 9.03%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 61.01%;
+right: 35.46%;
+top: 28.42%;
+bottom: 9.03%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 68.37%;
+right: 10.74%;
+top: 65.27%;
+bottom: 9.03%;
+
+background: #333E48;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.9%;
+right: 22.98%;
+top: 93.69%;
+bottom: 0%;
+
+background: #333E48;
+
+
+/* المشكلة مو في الذوق، ولا في جودة التصاميم لكن لما تشتغلين لحالك، وبدون أدوات تسندك حتى أجمل التصاميم ما تلقى فرصتها الحقيقية. */
+
+position: absolute;
+width: 279px;
+height: 96px;
+right: 30px;
+top: 701px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* الوصول محدود بمتابعاتك ما فيه أدوات تسويقية تدعمك ما عندك بيانات تعرفين منها مين العميلة، وإيش تفضّل وكل طلب؟ تردين، تتبعين الدفع، تجهزين، وتنسقين التوصيل .. وكل خطوة أنتِ المسؤولة عنها ! */
+
+position: absolute;
+width: 365px;
+height: 146px;
+right: 32px;
+top: 868px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #E5DCD2;
+
+
+
+/* ليش؟ */
+
+position: absolute;
+width: 89px;
+height: 42px;
+right: 32px;
+top: 829px;
+
+/* big */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+/* or 36px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #E5DCD2;
+
+
+
+/* وكذا .. يضيع الوقت، ويقلّ التركيز، وتنحط تصاميمك الجميلة .. في نظام ما يخدمها */
+
+position: absolute;
+width: 319px;
+height: 47px;
+right: 32px;
+top: 1012px;
+
+/* hilight */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #E5DCD2;
+
+
+
+/* تبغى تشتري فستان أو شنطة؟ تدخل Ounass، Namshi، SHEIN .. تشوف كل البراندات، تطلب، تدفع، وتتبع — من مكان واحد */
+
+position: absolute;
+width: 345px;
+height: 83px;
+right: 32px;
+top: 1168px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #E5DCD2;
+
+
+
+/* تخيّلي معنا تجربة العميلة */
+
+position: absolute;
+width: 173px;
+height: 39px;
+right: 32px;
+top: 1142px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #E5DCD2;
+
+
+
+/* والـنتيجــة ؟ العميلة تختار الأسهل، مو الأجمل ! لأن ما أحد جمع الاثنين . . . */
+
+position: absolute;
+width: 279px;
+height: 93px;
+right: 32px;
+top: 1438px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 160%;
+/* or 24px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #E5DCD2;
+
+
+
+/* إلـــى أن جـــــاءت بــايـــا */
+
+position: absolute;
+width: 200px;
+height: 51px;
+right: 111px;
+top: 1604px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 900;
+font-size: 24px;
+line-height: 120%;
+/* or 29px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* حتى الأكل؟ تطلبه من تطبيق فيه كل المطاعم */
+
+position: absolute;
+width: 247px;
+height: 55px;
+right: 32px;
+top: 1274px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #E5DCD2;
+
+
+
+/* لكن العباية؟ تجربة مختلفة . . ومــرهــقـــــة */
+
+position: absolute;
+width: 169px;
+height: 55px;
+right: 32px;
+top: 1353px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #E5DCD2;
+
+
+
+/* H1 */
+
+position: absolute;
+width: 207px;
+height: 48px;
+left: 201px;
+top: calc(50% - 48px/2 - 1246px);
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+display: flex;
+align-items: center;
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #E5DCD2;
+
+
+
+/* هي السوق اللي كانت تنتظره المصممة منصة ما تبغى تغيّرك .. بس تبغى تشيل عنك */
+
+position: absolute;
+width: 279px;
+height: 64px;
+right: 26px;
+top: 1699px;
+
+/* Head style */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* وش تحتاجيـن عشــان تركزيــن علــى التصميـم وبـــس؟ */
+
+position: absolute;
+width: 385px;
+height: 33px;
+right: 26px;
+top: 1762px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 300;
+font-size: 13px;
+line-height: 190%;
+/* or 25px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* بايا مو بـس منصـة */
+
+position: absolute;
+width: 142px;
+height: 41px;
+right: 29px;
+top: 1655px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+/* or 36px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* وكل هذا؟ تقدمه بــايـــا لأننا بنيناها عشانك */
+
+position: absolute;
+width: 340px;
+height: 45px;
+right: 36px;
+top: 2090px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 150%;
+/* or 30px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #343440;
+
+
+
+/* مساحة أنيقة تعرضين فيها تصاميمك، جنب نخبة المصممات سوق يربطك بعميلات من مختلف المدن، يشترون بثقة نظام متكامل يدير الطلبات، الدفع، والتوصيل بكل سلاسة أدوات تسويق جاهزة: خصومات، حملات، وظهور مميز تحليلات واضحة تساعدك تفهمين سلوك عميلتك، وتكبرين صح */
+
+position: absolute;
+width: 385px;
+height: 246px;
+right: 36px;
+top: 1819px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 361%;
+/* or 47px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* راح نطلق بايا على مراحل مدروسة وكل مرحلة مصمّمة عشان تكبرك وتسهّل شغلك */
+
+position: absolute;
+width: 320px;
+height: 56px;
+right: 34px;
+top: 2239px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* مراحل إطلاق بايا .. كل مرحلة تفتح لك أبواب جديدة */
+
+position: absolute;
+width: 306px;
+height: 28px;
+right: 34px;
+top: 2187px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* منصة بايا جاهزة اليوم للإطلاق وسوقك مفتوح من أول لحظـة */
+
+position: absolute;
+width: 316px;
+height: 66px;
+right: 47px;
+top: 2632px;
+
+/* Headlines */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 165%;
+/* or 33px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* المرحلة الاولى الموقع الإلكتروني (حاليا) */
+
+position: absolute;
+width: 234px;
+height: 28px;
+right: 34px;
+top: 2740px;
+
+/* Head style */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* نسوي للعميلة تجربة تليق بتصميمك */
+
+position: absolute;
+width: 238px;
+height: 28px;
+right: 44px;
+top: 3091px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* المرحلة الثانية تطبيق العميلة */
+
+position: absolute;
+width: 238px;
+height: 28px;
+right: 44px;
+top: 3063px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* كل ما كانت التجربة أجمل ترجع العميلة لك */
+
+position: absolute;
+width: 373px;
+height: 33px;
+right: 36px;
+top: 3351px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #343440;
+
+
+
+/* تطبيق أنيق وسهل، تقدر تطلب منه بثواني تتابع طلبها لحظة بلحظة، وتدفع بأمان التقييمات، العروض، وسهولة الاستخدام تخليها ترجع إطلاقه قريب، ويبدأ يشتغل لصالحك من أول يوم */
+
+position: absolute;
+width: 345px;
+height: 188px;
+right: 69px;
+top: 3132px;
+
+/* 1234 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 361%;
+/* or 47px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* ابدئي معنا اليوم وبايا تستقبلك */
+
+position: absolute;
+width: 375px;
+height: 36px;
+left: calc(50% - 375px/2 - 23.5px);
+top: 3001px;
+
+/* big */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+/* identical to box height, or 36px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #343440;
+
+
+
+/* تعرضين تصاميمك داخل سوق أنيق، يجمعك مع نخبة المصممات واجهة مصممة للعميلة عشان تطلب بثقة وسهولة كل منتج يظهر باسمك وهويتك الطلبات تشتغل من أول يوم، والدفع والتوصيل علينا */
+
+position: absolute;
+width: 350px;
+height: 188px;
+right: 69px;
+top: 2799px;
+
+/* 1234 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 361%;
+/* or 47px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* تصميمك يستحق يظهر بأفضل صورة ويوصل بأجمل طريقة */
+
+position: absolute;
+width: 232px;
+height: 66px;
+right: 44px;
+top: 3456px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* المرحلة الثالثة التصوير والتغليف */
+
+position: absolute;
+width: 210px;
+height: 25px;
+right: 44px;
+top: 3418px;
+
+/* Head style */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* نبني التجربة حولك عشان منتجك يعيش في ذهنها مو بس في دولابها */
+
+position: absolute;
+width: 281px;
+height: 58px;
+right: 44px;
+top: 3730px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* نصوّر عباياتك باحتراف، ونظهر تفاصيلها بوضوح وأناقة نختار الموديلات، الخلفيات، والإضاءة كل شيء يعكس هويتك نغلف الطلبات بتغليف أنيق مثل تصميمك العميلة تستلم منتجك بتجربة راقية تستحق التكرار */
+
+position: absolute;
+width: 392px;
+height: 142px;
+right: 69px;
+top: 3522px;
+
+/* 1234 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 361%;
+/* or 47px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* حياك بهذي الخطوات */
+
+position: absolute;
+width: 226px;
+height: 23px;
+right: 29px;
+top: 3875px;
+
+/* Head style */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* identical to box height, or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* جاهزة تنطلقين مع بايا؟ */
+
+position: absolute;
+width: 279px;
+height: 36px;
+right: 101px;
+top: 3818px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+/* identical to box height, or 36px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* رحلة الانطلاق تبدأ بخطوة و وراها فريق يشيل عنك */
+
+position: absolute;
+width: 260px;
+height: 72px;
+right: 90px;
+top: 4175px;
+
+/* big */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+/* or 36px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* مكالمة تعريفية نسمع اقتراحاتك، نجاوب على كل استفساراتك، ونشرح لك كيف تشتغل بايا مراجعة الاتفاقية والتسجيل نرسل لك رابط الاتفاقية والتسجيل، وتبدين معنا رسميًا نبدأ الانطلاق نجهّز متجرك عشان تبدأ الطلبات */
+
+position: absolute;
+width: 359px;
+height: 225px;
+right: 68px;
+top: 3912px;
+
+/* 123 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* عبايتك جاهزة توصل وحنا جاهزين نوصلك */
+
+position: absolute;
+width: 213px;
+height: 72px;
+right: 106px;
+top: 4569px;
+
+/* big */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+/* or 36px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* مدير انضمام خاص يتابع معك خطوة بخطوة واتساب الدعم نرد بسرعة على استفساراتك الإيميل partners@baya.sa */
+
+position: absolute;
+width: 325px;
+height: 98px;
+right: 67px;
+top: 4284px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 339%;
+/* or 51px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* الموقع الرسمي (نطلقه قريب، أول ما نكمل أول مجموعة من المتاجر) www.baya.sa */
+
+position: absolute;
+width: 325px;
+height: 46px;
+right: 69px;
+top: 4455px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 0px;
+/* or 0% */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* +966 55 686 5537 */
+
+position: absolute;
+width: 325px;
+height: 0px;
+right: 71px;
+top: 4382px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 0px;
+/* identical to box height, or 0% */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* room-tag-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 385px;
+top: 1966px;
+
+background: url(room-tag-icon.png);
+
+
+/* folder-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 385px;
+top: 1919px;
+
+background: url(folder-icon.png);
+
+
+/* attachment-pin-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 381px;
+top: 2897px;
+
+background: url(attachment-pin-icon.png);
+
+
+/* target-icon 2 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 381px;
+top: 2942px;
+
+background: url(wallet-icon.png);
+
+
+/* star-icon 2 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 379px;
+top: 3227px;
+
+background: url(star-icon.png);
+
+
+/* calendar-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 379px;
+top: 3279px;
+
+background: url(calendar-icon.png);
+
+
+/* camera-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 383px;
+top: 3525px;
+
+background: url(camera-icon.png);
+
+
+/* image-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 383px;
+top: 3574px;
+
+background: url(image-icon.png);
+
+
+/* heart-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 383px;
+top: 3663px;
+
+background: url(heart-icon.png);
+
+
+/* phone-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 383px;
+top: 3912px;
+
+background: url(phone-icon.png);
+
+
+/* flag-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 383px;
+top: 4079px;
+
+background: url(flag-icon.png);
+
+
+/* key-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 36px;
+left: 378px;
+top: 4294px;
+
+background: url(key-icon.png);
+
+
+/* phone-icon 2 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 378px;
+top: 4344px;
+
+background: url(phone-icon.png);
+
+
+/* email-icon 1 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 378px;
+top: 4395px;
+
+background: url(email-icon.png);
+
+
+/* globe-icon 2 */
+
+position: absolute;
+width: 37px;
+height: 37px;
+left: 378px;
+top: 4446px;
+
+background: url(globe-icon.png);
+
+
+/* اليوم .. المصممة تشتغل لحالها تصمم، ترد، تتابع الدفع، تنسق التوصيل، وتحاول تبني اسم وسط زحـــام السوق. */
+
+position: absolute;
+width: 274px;
+height: 109px;
+right: 32px;
+top: 320px;
+
+/* Body */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* ما فيه سوق يحتوي المصممات، ولا منصة تظهر إبداعاتهم،  */
+
+position: absolute;
+width: 297px;
+height: 55px;
+right: 32px;
+top: 493px;
+
+/* 123 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 190%;
+/* or 25px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* ولا تجربة تليق بالعباية اللي تعبوا عليها. */
+
+position: absolute;
+width: 297px;
+height: 27px;
+right: 32px;
+top: 544px;
+
+/* 123 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 190%;
+/* or 25px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* وكل هذا؟ داخل فقاعة منعزلة، ما يسمعها إلا متابعاتها */
+
+position: absolute;
+width: 297px;
+height: 51px;
+right: 32px;
+top: 415px;
+
+/* 123 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 190%;
+/* or 25px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* وبينما العالم يتقدّم... */
+
+position: absolute;
+width: 297px;
+height: 25px;
+right: 32px;
+top: 468px;
+
+/* 123 */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 190%;
+/* identical to box height, or 25px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* 11_Mindset_3D_Metal_Frame */
+
+position: absolute;
+width: 50px;
+height: 48px;
+left: 374px;
+top: 2800px;
+
+background: url(Pragmatica_3D_Set_Metal_11_Frame.png);
+border-radius: 402.63px;
+
+
+/* map-icon 2 */
+
+position: absolute;
+width: 37px;
+height: 36px;
+left: 385px;
+top: 1868px;
+
+background: url(map-icon.png);
+
+
+/* L-Newspaper */
+
+position: absolute;
+width: 28px;
+height: 39.64px;
+left: 387px;
+top: 4002px;
+
+filter: drop-shadow(71.7188px 71.7188px 119.531px rgba(16, 45, 97, 0.08));
+
+
+/* L-Newspaper */
+
+position: absolute;
+width: 28px;
+height: 39.64px;
+left: 387px;
+top: 4002px;
+
+background: url(.png);
+
+
+/* Mask group */
+
+position: absolute;
+width: 28px;
+height: 39.64px;
+left: 387px;
+top: 4002px;
+
+mix-blend-mode: multiply;
+
+
+/* L-Newspaper */
+
+position: absolute;
+width: 28px;
+height: 39.64px;
+left: 387px;
+top: 4002px;
+
+background: url(.png);
+
+
+/* Color Wrap */
+
+position: absolute;
+width: 33.46px;
+height: 47.38px;
+left: 387.01px;
+top: 4002px;
+
+
+
+/* Color 1 */
+
+position: absolute;
+width: 33.46px;
+height: 47.38px;
+left: 387.01px;
+top: 4002px;
+
+
+
+/* Color */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #EFEFEF;
+
+
+/* L-Newspaper Element */
+
+position: absolute;
+width: 14.05px;
+height: 19.9px;
+left: 392.43px;
+top: 4012.04px;
+
+background: url(.png);
+
+
+/* Mask group */
+
+position: absolute;
+width: 14.05px;
+height: 19.9px;
+left: 392.43px;
+top: 4012.04px;
+
+mix-blend-mode: multiply;
+filter: drop-shadow(-8.36719px 6.57422px 14.3438px rgba(0, 0, 0, 0.08));
+
+
+/* L-Newspaper */
+
+position: absolute;
+width: 14.05px;
+height: 19.9px;
+left: 392.43px;
+top: 4012.04px;
+
+background: url(.png);
+
+
+/* Color Wrap */
+
+position: absolute;
+width: 33.46px;
+height: 47.38px;
+left: 385.4px;
+top: 3995.3px;
+
+
+
+/* Color 2 */
+
+position: absolute;
+width: 33.46px;
+height: 47.38px;
+left: 385.4px;
+top: 3995.3px;
+
+
+
+/* Color */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* L-Chart */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: 388px;
+top: 2013px;
+
+/* Left */
+filter: drop-shadow(60px 60px 100px rgba(16, 45, 97, 0.08));
+
+
+/* L-Chart */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: 388px;
+top: 2013px;
+
+background: url(image (38).png);
+
+
+/* Mask group */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: 388px;
+top: 2013px;
+
+mix-blend-mode: multiply;
+
+
+/* L-Chart */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: 388px;
+top: 2013px;
+
+background: url(image (38).png);
+
+
+/* Color Wrap */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: 388px;
+top: 2013px;
+
+
+
+/* Color 1 */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: 388px;
+top: 2013px;
+
+
+
+/* Color */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #DDDDDD;
+
+
+/* L-Chart Element */
+
+position: absolute;
+width: 18.44px;
+height: 19.46px;
+left: 393.3px;
+top: 2020px;
+
+background: url(image (39).png);
+
+
+/* Mask group */
+
+position: absolute;
+width: 18.44px;
+height: 19.46px;
+left: 393.3px;
+top: 2020px;
+
+mix-blend-mode: multiply;
+filter: drop-shadow(-7px 5.5px 12px rgba(0, 0, 0, 0.08));
+
+
+/* L-Chart Element */
+
+position: absolute;
+width: 18.44px;
+height: 19.46px;
+left: 393.3px;
+top: 2020px;
+
+background: url(image (39).png);
+
+
+/* Color Wrap */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: calc(50% - 31px/2 + 182.5px);
+top: calc(50% - 32.72px/2 - 318.26px);
+
+
+
+/* Color 2 */
+
+position: absolute;
+width: 31px;
+height: 32.72px;
+left: 387px;
+top: 2013.38px;
+
+
+
+/* Color */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* White Overlay */
+background: rgba(255, 255, 255, 0.8);
+
+
+/* Screenshot_2025-07-18_at_10.38.24_AM-removebg-preview 1 */
+
+position: absolute;
+width: 28px;
+height: 41px;
+left: 388px;
+top: 1823px;
+
+background: url(Screenshot_2025-07-18_at_10.38.24_AM-removebg-preview.png);
+
+
+/* 24 1 */
+
+position: absolute;
+width: 40px;
+height: 44px;
+left: 377px;
+top: 3132px;
+
+background: url(24.png);
+
+
+/* Screenshot_2025-07-18_at_10.35.03_AM-removebg-preview 1 */
+
+position: absolute;
+width: 28px;
+height: 29px;
+left: 383px;
+top: 3187px;
+
+background: url(Screenshot_2025-07-18_at_10.35.03_AM-removebg-preview.png);
+
+
+/* Screenshot_2025-07-18_at_11.00.07_AM-removebg-preview 1 */
+
+position: absolute;
+width: 36px;
+height: 33px;
+left: 383px;
+top: 3620px;
+
+background: url(Screenshot_2025-07-18_at_11.00.07_AM-removebg-preview.png);
+
+
+/* التصوير والتغليف من بايا لك */
+
+position: absolute;
+width: 251px;
+height: 27px;
+right: 50px;
+top: 2573px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* تطبيق العميلة قريب جدا */
+
+position: absolute;
+width: 221px;
+height: 24px;
+right: 52px;
+top: 2496px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 150%;
+/* or 22px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #333E48;
+
+
+
+/* الموقع جاهز اليوم */
+
+position: absolute;
+width: 263px;
+height: 36px;
+right: 52px;
+top: 2418px;
+
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 190%;
+/* or 28px */
+text-align: right;
+letter-spacing: -0.01em;
+
+color: #333E48;
+
+
+
+/* Vector 25 */
+
+position: absolute;
+width: 0px;
+height: 150px;
+left: 402px;
+top: 2434px;
+
+border: 1px solid #333E48;
+
+
+/* Ellipse 1723 */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 398px;
+top: 2426px;
+
+background: #BFA67A;
+
+
+/* Ellipse 1724 */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 398px;
+top: 2504px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 1725 */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 398px;
+top: 2582px;
+
+background: #D9D9D9;
+
+
+/* كــــل مرحلـــة تشتـغــــل لصالحــك وبايا تكبر معـــــك خطوة بخطوة */
+
+position: absolute;
+width: 313px;
+height: 72px;
+left: calc(50% - 313px/2 + 21.5px);
+top: 2317px;
+
+/* big */
+font-family: 'Tajawal';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 150%;
+/* or 36px */
+text-align: right;
+letter-spacing: -0.022em;
+
+color: #343440;
+
